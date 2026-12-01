@@ -1,5 +1,12 @@
 # Cobra — an offline chess app with a local bot
 
+<!-- badges:begin -->
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+![Top language](https://img.shields.io/github/languages/top/TheShadowNinjaGMD/cobra-chess)
+[![Stars](https://img.shields.io/github/stars/TheShadowNinjaGMD/cobra-chess?style=flat)](https://github.com/TheShadowNinjaGMD/cobra-chess/stargazers)
+[![Live demo](https://img.shields.io/badge/demo-live-brightgreen)](https://theshadowninjagmd.github.io/cobra-chess/)
+<!-- badges:end -->
+
 Play against Cobra, an on-device Stockfish 18 bot, with a live evaluation
 bar, hints, takebacks, right-click arrows, post-game review, and PGN/FEN
 import. No account, no server, no network calls once the page is open.
@@ -52,3 +59,21 @@ Analysis shows an evaluation graph (click to jump) and key-moment navigation.
 
 ## Publishing
 `./push-to-github.sh [repo] [--private|--public]`
+
+<!-- license:begin -->
+## License
+
+Released under the [MIT License](LICENSE).
+<!-- license:end -->
+
+<!-- more-projects:begin -->
+## Check Out My Other Projects
+
+| Project | Type |
+|---|---|
+| [SwiftNote](https://github.com/TheShadowNinjaGMD/SwiftNote) | macOS app |
+| [Timely.app](https://github.com/TheShadowNinjaGMD/Timely.app) | Web app |
+| [Focus-Shade](https://github.com/TheShadowNinjaGMD/Focus-Shade) | macOS app |
+| [remindersmenubar](https://github.com/TheShadowNinjaGMD/remindersmenubar) | macOS app |
+| [All projects](https://theshadowninjagmd.github.io/) | Portfolio |
+<!-- more-projects:end -->
